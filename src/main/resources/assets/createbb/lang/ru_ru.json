@@ -59,6 +59,13 @@
 
   "creativetab.createbb.createbb": "Create: Всё Тяжко",
 
-  "item.createbb.packed_flour": "Packed Flour",
-  "item.createbb.popcorners": "Popcorners"
+  "item.createbb.packed_flour": "Прессованная мука",
+  "item.createbb.popcorners": "Popcorners",
+
+  "painting.createbb.los_pollos_hermanos_1x1.author": "Humberto Puentes-Segura",
+  "painting.createbb.los_pollos_hermanos_1x1.title": "Los Pollos Hermanos (1x1)",
+  "painting.createbb.los_pollos_hermanos_2x2.author": "Humberto Puentes-Segura",
+  "painting.createbb.los_pollos_hermanos_2x2.title": "Los Pollos Hermanos (2x2)",
+  "painting.createbb.saul.author": "Vince Gilligan",
+  "painting.createbb.saul.title": "Сол"
 }
